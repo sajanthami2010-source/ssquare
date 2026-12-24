@@ -1,6 +1,6 @@
 body{
 	height: 100%;
-	background-image: url("sakura.jpg");
+	background-image: url("sakura2.png");
 	background-size: cover;
 	background-repeat: no-repeat;
 	background-position: center;
@@ -11,7 +11,7 @@ body{
 }
 .welcome{
 	background: rgba(255, 255, 255, 0.027);
-	backdrop-filter: blur(8px);
+	backdrop-filter: blur(15px);
 	border-top: 1px solid rgb(255, 255, 255, 0.4);
 	border-left: 1px solid rgb(255, 255, 255, 0.3);
 	text-align: center;
@@ -28,14 +28,16 @@ body{
 	color: #F5BFC5;
 	font-size: 40px;
 	font-family: sans-serif, helvetica, callibri;
+	text-shadow: 0px 0px 12px rgba(255, 170, 190, 0.5);
 	margin-bottom: 10px;
 	transition: 0.5s ease-out;
 }
 .welcome-subtitle{
 	color: #ffffff;
-	font-family: arial-black;
+	font-family: poppins;
 	font-weight: bold;
 	font-size: 15px;
+	letter-spacing: 1.5px;
 	margin-bottom: 45px;
 	transition: 0.5s ease-out;
 }
