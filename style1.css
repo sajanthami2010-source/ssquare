@@ -1,0 +1,43 @@
+.welcome{
+	background-color: f0f4ff;
+	text-align: center;
+	padding: 60px 30px;
+	margin-top: 30px;
+}
+.welcome-title{
+	color: #2b3a67;
+	font-size: 40px;
+	font-family: sans-serif, helvetica, callibri;
+	margin-bottom: 10px;
+	transition: 0.5s ease-out;
+}
+.welcome-subtitle{
+	color: #444;
+	font-family: arial-black;
+	font-weight: bold;
+	font-size: 15px;
+	margin-bottom: 30px;
+	transition: 0.5s ease-out;
+}
+.welcome-subtitle:hover{
+		transform: scale(1.05);
+}
+.next{
+	color: #ffffff;
+	font-family: times new roman;
+	background-color: #2b3a67;
+	padding: 8px 18px;
+	font-size: 16px;
+	text-decoration: none;
+	font-weight: bold;
+	border-radius: 4px;
+	transition: 0.3s ease-out;
+}
+.next:hover{
+	background-color: #2869cc;
+	transform: scale(1.05);
+}
+.welcome-title:hover{
+	color: #2869cc;
+	transform: scale(1.05);
+}
