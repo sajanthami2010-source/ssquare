@@ -1,43 +1,63 @@
+body{
+	height: 100%;
+	background-image: url("sakura.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-attachment: fixed;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
 .welcome{
-	background-color: f0f4ff;
+	background: rgba(255, 255, 255, 0.027);
+	backdrop-filter: blur(8px);
+	border-top: 1px solid rgb(255, 255, 255, 0.4);
+	border-left: 1px solid rgb(255, 255, 255, 0.3);
 	text-align: center;
-	padding: 60px 30px;
-	margin-top: 30px;
+	padding: 30px 15px;
+	border-radius: 50px;
+	height: 250px;
+	width: 550px;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: center;
 }
 .welcome-title{
-	color: #2b3a67;
+	color: #F5BFC5;
 	font-size: 40px;
 	font-family: sans-serif, helvetica, callibri;
 	margin-bottom: 10px;
 	transition: 0.5s ease-out;
 }
 .welcome-subtitle{
-	color: #444;
+	color: #ffffff;
 	font-family: arial-black;
 	font-weight: bold;
 	font-size: 15px;
-	margin-bottom: 30px;
+	margin-bottom: 45px;
 	transition: 0.5s ease-out;
 }
 .welcome-subtitle:hover{
 		transform: scale(1.05);
 }
 .next{
-	color: #ffffff;
+	color: #000000;
 	font-family: times new roman;
-	background-color: #2b3a67;
+	background-color: #F5BFC5;
 	padding: 8px 18px;
 	font-size: 16px;
 	text-decoration: none;
 	font-weight: bold;
 	border-radius: 4px;
-	transition: 0.3s ease-out;
+	transition: 0.2s ease-out;
 }
 .next:hover{
-	background-color: #2869cc;
+	background-color: #DE6FA1;
 	transform: scale(1.05);
 }
 .welcome-title:hover{
-	color: #2869cc;
+	color: #DE6FA1;
 	transform: scale(1.05);
 }
