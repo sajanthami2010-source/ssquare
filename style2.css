@@ -1,6 +1,6 @@
 	body{
       font-family: times new roman;
-	  background-image: url("sakura.png");
+	  background: linear-gradient(to bottom, #F5A6CB, #FFD1E5);
 	  background-size: cover;
 	  background-attachment: fixed;
 	  background-position: center;
@@ -15,16 +15,18 @@
       background: #ffffff;
       padding: 2rem;
       border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
       width: 100%;
       max-width: 360px;
 }
 	h1{
       margin-top: 0;
       margin-bottom: 1.5rem;
-      color: #333;
+      color: #21152f;
       text-align: center;
 	  font-family: times new roman;
+	  text-shadow: 0px 0px 12px rgba(0, 0, 0, 0.3);
+	  letter-spacing: 2px;
 }
 	.form-group{
       margin-bottom: 1rem;
@@ -33,8 +35,9 @@
       display: block;
       margin-bottom: 0.4rem;
       font-weight: 600;
-      color: #555;
+      color: #21152f;
       font-size: 0.9rem;
+	  font-family: poppins, sans-serif;
     }
      input{
       width: 100%;
@@ -51,7 +54,7 @@
 	button{
       width: 100%;
       padding: 0.75rem;
-      background-color: #0066cc;
+      background-color: #21152F;
       color: white;
       border: none;
       border-radius: 4px;
@@ -63,6 +66,21 @@
 	}
 
     button:hover{
-      background-color: #0052a3;
-	  transform: scale(1.05);
+    background-color: #0052a3;
+	transform: scale(1.05);
     }
+	.form{
+	background: rgba(255, 255, 255, 0.12);
+	backdrop-filter: blur(20px);
+	border-top: 1px solid rgb(255, 255, 255, 0.5);
+	border-left: 1px solid rgb(255, 255, 255, 0.4);
+	padding: 30px 30px;
+	border-radius: 50px;
+	width: 80%;
+	max-width: 300px;
+	max-height: 600px;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: center;
+	}
